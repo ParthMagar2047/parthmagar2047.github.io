@@ -1,0 +1,11 @@
+body {
+    background-image: url('345.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(156, 55, 24);
+}

@@ -1,0 +1,29 @@
+                                h2 {
+                            color: rgb(108, 82, 156);
+                        }
+                        
+                        @media(max-width:600px;
+                        ) {
+                            background-color: red;
+                            color: white;
+                        }
+                        
+                        body {
+                            margin: 0;
+                            padding: 0;
+                            font-family: Arial;
+                            background-color: lightblue;
+                            color: black;
+                            flex-direction: row;
+                            flex-direction: column;
+                        }
+                        
+                        nav h2 {
+                            margin: 0;
+                            color: rgb(172, 66, 34);
+                            text-align: center;
+                            hr {
+                                height: 2px;
+                                background-color: #0b1c2d;
+                                border: none;
+                                margin: 15px 0;

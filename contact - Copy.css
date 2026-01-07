@@ -1,0 +1,13 @@
+body {
+    background: lightblue;
+    font-family: Tahoma;
+}
+
+div {
+    background-color: #0b1c2d;
+    padding: 10px;
+}
+
+body {
+    background-image: url('123.JPG');
+}
